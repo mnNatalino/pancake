@@ -1,4 +1,4 @@
-# resilient
+# pancake
 
 ![npm](https://img.shields.io/npm/v/zauth.svg) ![Build Status](https://travis-ci.com/AndrewRedican/zauth.svg?branch=master) ![npm](https://img.shields.io/npm/dm/zauth.svg) [![Known Vulnerabilities](https://snyk.io/test/github/AndrewRedican/zauth/badge.svg)](https://snyk.io/test/github/{username}/{repo}) [![All Contributors](https://img.shields.io/badge/all_contributors-15-orange.svg?style=flat-square)](#contributors)
 
